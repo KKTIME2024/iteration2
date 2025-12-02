@@ -16,12 +16,16 @@ SOURCES += \
         the_button.cpp \
         the_player.cpp \
         tomeo.cpp \
-        camerawidget.cpp
+        camerawidget.cpp \
+        screencapturer.cpp \
+        deviceinfohelper.cpp
 
 HEADERS += \
     the_button.h \
     the_player.h \
-    camerawidget.h
+    camerawidget.h \
+    screencapturer.h \
+    deviceinfohelper.h
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin

@@ -1,0 +1,10 @@
+release/the_button.o
+release/the_player.o
+release/tomeo.o
+release/camerawidget.o
+release/screencapturer.o
+release/deviceinfohelper.o
+release/moc_the_button.o
+release/moc_the_player.o
+release/moc_camerawidget.o
+release/moc_screencapturer.o

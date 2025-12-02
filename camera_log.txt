@@ -559,3 +559,133 @@
 2025-12-02 16:07:09: Camera status changed to: StoppingStatus (7)
 2025-12-02 16:07:09: Camera status changed to: LoadedStatus (4)
 2025-12-02 16:07:09: Camera state changed to: LoadedState (1)
+2025-12-02 16:57:05: Camera setup completed successfully
+2025-12-02 16:57:15: Camera started
+2025-12-02 16:57:16: Recording started, file: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/videos/20251202_165716.mp4
+2025-12-02 16:57:21: Photo capture started, ID: 1
+2025-12-02 16:57:21: Image saved: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/videos/20251202_165721.jpg, ID: 1
+2025-12-02 17:00:15: Camera setup completed successfully
+2025-12-02 17:00:20: Camera started
+2025-12-02 17:00:21: Recording started, file: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/videos/20251202_170021.mp4
+2025-12-02 17:00:24: Video saved: 
+2025-12-02 17:00:24: Recording stopped
+2025-12-02 17:00:33: Photo capture started, ID: 1
+2025-12-02 17:00:33: Image saved: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/videos/20251202_170033.jpg, ID: 1
+2025-12-02 17:11:48: Supported container formats: 
+2025-12-02 17:11:48: Supported video codecs: 
+2025-12-02 17:11:48: Supported audio codecs: 
+2025-12-02 17:11:48: No supported containers found
+2025-12-02 17:11:48: Camera setup completed successfully
+2025-12-02 17:12:00: Camera started
+2025-12-02 17:12:07: Camera mode switching, waiting 500ms
+2025-12-02 17:12:08: No supported containers available, trying default settings
+2025-12-02 17:12:08: Recording started, file: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/videos/20251202_171208.mp4
+2025-12-02 17:12:11: Video saved: 
+2025-12-02 17:12:11: Recording stopped
+2025-12-02 17:12:37: Photo capture started, ID: 1
+2025-12-02 17:12:37: Image saved: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/videos/20251202_171237.jpg, ID: 1
+2025-12-02 17:21:38: Supported container formats: 
+2025-12-02 17:21:38: Supported video codecs: 
+2025-12-02 17:21:38: Supported audio codecs: 
+2025-12-02 17:21:38: No supported containers found
+2025-12-02 17:21:38: Camera setup completed successfully
+2025-12-02 17:21:44: Camera started
+2025-12-02 17:21:46: Camera mode switching, waiting 500ms
+2025-12-02 17:21:46: No supported containers available, trying default settings
+2025-12-02 17:21:46: Recording started, file: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/videos/20251202_172146.mp4
+2025-12-02 17:21:49: Video saved: 
+2025-12-02 17:21:49: Recording stopped
+2025-12-02 17:22:08: Camera mode switching, waiting 500ms
+2025-12-02 17:22:09: No supported containers available, trying default settings
+2025-12-02 17:22:09: Recording started, file: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/videos/20251202_172209.mp4
+2025-12-02 17:22:10: Video saved: 
+2025-12-02 17:22:10: Recording stopped
+2025-12-02 17:32:30: No cameras found
+2025-12-02 17:32:36: Cannot start recording: camera not active or already recording
+2025-12-02 17:39:09: Supported container formats: 
+2025-12-02 17:39:09: Supported video codecs: 
+2025-12-02 17:39:09: Supported audio codecs: 
+2025-12-02 17:39:09: No supported containers found
+2025-12-02 17:39:09: Camera setup completed successfully
+2025-12-02 17:39:14: Camera started
+2025-12-02 17:39:16: Camera mode switching, waiting 500ms
+2025-12-02 17:39:16: No supported containers available, trying default settings
+2025-12-02 17:39:16: Recording started, file: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/videos/20251202_173916.mp4
+2025-12-02 17:39:19: Video saved: 
+2025-12-02 17:39:19: Recording stopped
+2025-12-02 17:48:20: Supported container formats: 
+2025-12-02 17:48:20: Supported video codecs: 
+2025-12-02 17:48:20: Supported audio codecs: 
+2025-12-02 17:48:20: No supported containers found
+2025-12-02 17:48:20: Camera setup completed successfully
+2025-12-02 17:48:28: Camera started
+2025-12-02 17:48:31: Camera mode switching, waiting 500ms
+2025-12-02 17:48:31: Recording started with forced MP4 format, file: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/videos/20251202_174831.mp4
+2025-12-02 17:48:34: Video saved: 
+2025-12-02 17:48:34: Qt recording stopped
+2025-12-02 17:51:08: Supported container formats: 
+2025-12-02 17:51:08: Supported video codecs: 
+2025-12-02 17:51:08: Supported audio codecs: 
+2025-12-02 17:51:08: No supported containers found
+2025-12-02 17:51:08: Camera setup completed successfully
+2025-12-02 17:51:24: Camera started
+2025-12-02 17:51:26: Camera mode switching, waiting 500ms
+2025-12-02 17:51:27: Recording started with forced MP4 format, file: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/videos/20251202_175127.mp4
+2025-12-02 17:51:32: Video saved: 
+2025-12-02 17:51:32: Qt recording stopped
+2025-12-02 17:51:35: Camera stopped
+2025-12-02 17:51:36: Camera started
+2025-12-02 17:51:37: Photo capture started, ID: 1
+2025-12-02 17:51:37: Image saved: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/videos/20251202_175137.jpg, ID: 1
+2025-12-02 17:51:45: Camera stopped
+2025-12-02 17:52:24: Supported container formats: 
+2025-12-02 17:52:24: Supported video codecs: 
+2025-12-02 17:52:24: Supported audio codecs: 
+2025-12-02 17:52:24: No supported containers found
+2025-12-02 17:52:24: Camera setup completed successfully
+2025-12-02 17:52:38: Camera started
+2025-12-02 17:52:39: Camera mode switching, waiting 500ms
+2025-12-02 17:52:40: Recording started with forced MP4 format, file: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/videos/20251202_175240.mp4
+2025-12-02 17:52:44: Video saved: 
+2025-12-02 17:52:44: Qt recording stopped
+2025-12-02 17:52:46: Camera stopped
+2025-12-02 18:22:15: Supported container formats: 
+2025-12-02 18:22:15: Supported video codecs: 
+2025-12-02 18:22:15: Supported audio codecs: 
+2025-12-02 18:22:15: No supported containers found
+2025-12-02 18:22:15: Camera setup completed successfully
+2025-12-02 18:22:18: Camera started
+2025-12-02 18:22:20: Camera mode switching, waiting 500ms
+2025-12-02 18:22:20: Running camera and recording system test on first recording attempt
+2025-12-02 18:22:20: === Starting Camera Recording Test ===
+2025-12-02 18:22:20: Camera initialized successfully
+2025-12-02 18:22:20: Camera state: 2
+2025-12-02 18:22:20: Media recorder available, state: 0
+2025-12-02 18:22:20: Supported container formats:
+2025-12-02 18:22:20: Supported video codecs:
+2025-12-02 18:22:20: Video encoder capabilities:
+2025-12-02 18:22:20:   Supported resolutions: 0
+2025-12-02 18:22:20:   Supported frame rates: 0
+2025-12-02 18:22:20: FFmpeg not found
+2025-12-02 18:22:20: Application directory: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/debug
+2025-12-02 18:22:20: Successfully created directory: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/debug/videos
+2025-12-02 18:22:20: Path is writable, will save to: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/debug/videos/20251202_182220.mp4
+2025-12-02 18:22:20: Test output directory: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/debug/videos
+2025-12-02 18:22:20: Directory exists: Yes
+2025-12-02 18:22:20: Write permission test successful
+2025-12-02 18:22:20: === Camera Recording Test Completed ===
+2025-12-02 18:22:20: Starting recording process
+2025-12-02 18:22:20: No supported containers found, still trying mp4
+2025-12-02 18:22:20: No supported video codecs found, using default
+2025-12-02 18:22:20: Video settings: resolution=640x480, fps=30, quality=3, codec=
+2025-12-02 18:22:20: Application directory: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/debug
+2025-12-02 18:22:20: Using existing writable directory: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/debug/videos
+2025-12-02 18:22:20: Path is writable, will save to: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/debug/videos/20251202_182220.mp4
+2025-12-02 18:22:20: Generated filename: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/debug/videos/20251202_182220.mp4
+2025-12-02 18:22:20: Set output location to: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/debug/videos/20251202_182220.mp4, actual location: 
+2025-12-02 18:22:20: Before record() - camera state: 2, recorder state: 0, error: 0
+2025-12-02 18:22:20: After record() - camera state: 2, recorder state: 0, error: 0, errorString: 
+2025-12-02 18:22:20: Recording started with container format: mp4, file: E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/debug/videos/20251202_182220.mp4
+2025-12-02 18:22:26: Stopping recording
+2025-12-02 18:22:26: Stopping Qt media recorder
+2025-12-02 18:22:26: Qt media recorder is not in recording state, current state: 0

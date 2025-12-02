@@ -1,0 +1,10 @@
+debug/the_button.o
+debug/the_player.o
+debug/tomeo.o
+debug/camerawidget.o
+debug/screencapturer.o
+debug/deviceinfohelper.o
+debug/moc_the_button.o
+debug/moc_the_player.o
+debug/moc_camerawidget.o
+debug/moc_screencapturer.o
