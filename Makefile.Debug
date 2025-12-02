@@ -527,6 +527,13 @@ debug/moc_camerawidget.cpp: camerawidget.h \
 		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qlayout.h \
 		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qlayoutitem.h \
 		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qgridlayout.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/QTimer \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qtimer.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qbasictimer.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/QThread \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qthread.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qdeadlinetimer.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qelapsedtimer.h \
 		debug/moc_predefs.h \
 		D:/QT/5.15.2/mingw81_64/bin/moc.exe
 	D:\QT\5.15.2\mingw81_64\bin\moc.exe $(DEFINES) --include "E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2/debug/moc_predefs.h" -ID:/QT/5.15.2/mingw81_64/mkspecs/win32-g++ -I"E:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/iteration2" -ID:/QT/5.15.2/mingw81_64/include -ID:/QT/5.15.2/mingw81_64/include/QtMultimediaWidgets -ID:/QT/5.15.2/mingw81_64/include/QtWidgets -ID:/QT/5.15.2/mingw81_64/include/QtMultimedia -ID:/QT/5.15.2/mingw81_64/include/QtGui -ID:/QT/5.15.2/mingw81_64/include/QtANGLE -ID:/QT/5.15.2/mingw81_64/include/QtNetwork -ID:/QT/5.15.2/mingw81_64/include/QtCore -ID:/QT/Tools/mingw810_64/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++ -ID:/QT/Tools/mingw810_64/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++/x86_64-w64-mingw32 -ID:/QT/Tools/mingw810_64/lib/gcc/x86_64-w64-mingw32/8.1.0/include/c++/backward -ID:/QT/Tools/mingw810_64/lib/gcc/x86_64-w64-mingw32/8.1.0/include -ID:/QT/Tools/mingw810_64/lib/gcc/x86_64-w64-mingw32/8.1.0/include-fixed -ID:/QT/Tools/mingw810_64/x86_64-w64-mingw32/include camerawidget.h -o debug\moc_camerawidget.cpp
@@ -1116,6 +1123,8 @@ debug/tomeo.o: tomeo.cpp D:/QT/5.15.2/mingw81_64/include/QtWidgets/QApplication 
 		D:/QT/5.15.2/mingw81_64/include/QtCore/QTimer \
 		D:/QT/5.15.2/mingw81_64/include/QtCore/qtimer.h \
 		D:/QT/5.15.2/mingw81_64/include/QtCore/qbasictimer.h \
+		D:/QT/5.15.2/mingw81_64/include/QtMultimedia/QMultimedia \
+		D:/QT/5.15.2/mingw81_64/include/QtGui/QKeyEvent \
 		the_player.h \
 		D:/QT/5.15.2/mingw81_64/include/QtMultimedia/QMediaPlayer \
 		D:/QT/5.15.2/mingw81_64/include/QtMultimedia/qmediaplayer.h \
@@ -1145,6 +1154,10 @@ debug/tomeo.o: tomeo.cpp D:/QT/5.15.2/mingw81_64/include/QtWidgets/QApplication 
 		D:/QT/5.15.2/mingw81_64/include/QtMultimedia/QCameraInfo \
 		D:/QT/5.15.2/mingw81_64/include/QtMultimedia/qcamerainfo.h \
 		D:/QT/5.15.2/mingw81_64/include/QtCore/QDateTime \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/QThread \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qthread.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qdeadlinetimer.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qelapsedtimer.h \
 		screencapturer.h \
 		D:/QT/5.15.2/mingw81_64/include/QtCore/QObject \
 		D:/QT/5.15.2/mingw81_64/include/QtCore/QProcess \
@@ -1306,15 +1319,44 @@ debug/camerawidget.o: camerawidget.cpp camerawidget.h \
 		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qlayout.h \
 		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qlayoutitem.h \
 		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qgridlayout.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/QTimer \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qtimer.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qbasictimer.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/QThread \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qthread.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qdeadlinetimer.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qelapsedtimer.h \
+		deviceinfohelper.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/QStringList \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/QRect \
+		D:/QT/5.15.2/mingw81_64/include/QtWidgets/QComboBox \
+		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qcombobox.h \
+		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qabstractitemdelegate.h \
+		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qstyleoption.h \
+		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qabstractspinbox.h \
+		D:/QT/5.15.2/mingw81_64/include/QtGui/qvalidator.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qregularexpression.h \
+		D:/QT/5.15.2/mingw81_64/include/QtGui/qicon.h \
+		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qslider.h \
+		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qabstractslider.h \
+		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qstyle.h \
+		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qtabbar.h \
+		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qtabwidget.h \
+		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qrubberband.h \
+		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qframe.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qabstractitemmodel.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/QCoreApplication \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qcoreapplication.h \
+		D:/QT/5.15.2/mingw81_64/include/QtCore/qeventloop.h \
 		D:/QT/5.15.2/mingw81_64/include/QtCore/QDebug \
 		D:/QT/5.15.2/mingw81_64/include/QtCore/QFile \
 		D:/QT/5.15.2/mingw81_64/include/QtCore/QTextStream \
 		D:/QT/5.15.2/mingw81_64/include/QtCore/QStandardPaths \
 		D:/QT/5.15.2/mingw81_64/include/QtCore/qstandardpaths.h \
 		D:/QT/5.15.2/mingw81_64/include/QtCore/QUrl \
-		D:/QT/5.15.2/mingw81_64/include/QtCore/QTimer \
-		D:/QT/5.15.2/mingw81_64/include/QtCore/qtimer.h \
-		D:/QT/5.15.2/mingw81_64/include/QtCore/qbasictimer.h
+		D:/QT/5.15.2/mingw81_64/include/QtWidgets/QMessageBox \
+		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qmessagebox.h \
+		D:/QT/5.15.2/mingw81_64/include/QtWidgets/qdialog.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o debug\camerawidget.o camerawidget.cpp
 
 debug/screencapturer.o: screencapturer.cpp screencapturer.h \

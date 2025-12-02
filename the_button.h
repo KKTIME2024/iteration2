@@ -30,10 +30,28 @@ public:
     
     void setFavorite(bool favorite) {
         isFavorite = favorite;
+        // 保留原有样式，只添加或移除收藏相关样式
+        QString baseStyle = R"(
+            QPushButton {
+                border: 2px solid #4a90e2;
+                border-radius: 8px;
+                background-color: rgba(26, 26, 26, 0.9);
+                padding: 5px;
+                color: #ffffff;
+                font-size: 12px;
+            }
+            QPushButton:hover {
+                background-color: rgba(74, 144, 226, 0.8);
+                border-color: #5aa0f2;
+            }
+            QPushButton:pressed {
+                background-color: rgba(84, 154, 236, 0.9);
+            }
+        )";
         if (isFavorite) {
-            setStyleSheet("color: gold;");
+            setStyleSheet(baseStyle + " QPushButton { color: gold; border-color: gold; }");
         } else {
-            setStyleSheet("");
+            setStyleSheet(baseStyle);
         }
     }
 

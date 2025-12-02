@@ -159,9 +159,10 @@ int main(int argc, char *argv[]) {
         QLabel {
             background-color: rgba(0, 0, 0, 0.8);
             color: #ffffff;
-            padding: 4px 8px;
-            border-radius: 4px;
-            font-size: 12px;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 500;
         }
     )");
     dragTimeLabel->hide();
@@ -261,7 +262,7 @@ int main(int argc, char *argv[]) {
     
     QPushButton *playButton = new QPushButton();
     playButton->setIcon(QApplication::style()->standardIcon(QStyle::SP_MediaPlay));
-    playButton->setFixedSize(32, 32);
+    playButton->setFixedSize(40, 40);
     playButton->setToolTip("Play/Pause");
     QObject::connect(playButton, &QPushButton::clicked, [player, playButton]() {
         if (player->state() == QMediaPlayer::PlayingState) {
@@ -298,16 +299,16 @@ int main(int argc, char *argv[]) {
     
     // 将加载指示器添加到视频控制布局中
     QHBoxLayout *playbackLayout = new QHBoxLayout();
-    // 设置统一按钮高度，确保对齐
-    previousButton->setFixedSize(32, 32);
-    playButton->setFixedSize(32, 32);
-    nextButton->setFixedSize(32, 32);
+    // 设置统一按钮大小，确保对齐
+    previousButton->setFixedSize(40, 40);
+    nextButton->setFixedSize(40, 40);
+    loadingIndicator->setFixedSize(40, 40);
     // 设置布局对齐方式
     playbackLayout->addWidget(previousButton, 0, Qt::AlignVCenter);
     playbackLayout->addWidget(playButton, 0, Qt::AlignVCenter);
     playbackLayout->addWidget(loadingIndicator, 0, Qt::AlignVCenter);
     playbackLayout->addWidget(nextButton, 0, Qt::AlignVCenter);
-    playbackLayout->setSpacing(8);
+    playbackLayout->setSpacing(12);
     playbackLayout->setAlignment(Qt::AlignCenter);
     
     QPushButton *playModeButton = new QPushButton("Play Mode: Normal");
@@ -343,7 +344,7 @@ int main(int argc, char *argv[]) {
     QPushButton *resetSpeedButton = new QPushButton();
     resetSpeedButton->setIcon(QApplication::style()->standardIcon(QStyle::SP_BrowserReload));
     resetSpeedButton->setToolTip("Reset Speed to 1.0x");
-    resetSpeedButton->setFixedSize(24, 24);
+    resetSpeedButton->setFixedSize(32, 32);
     
     // 速度切换逻辑
     auto updateSpeedButton = [player, speedButton](int speed) {
@@ -471,9 +472,10 @@ int main(int argc, char *argv[]) {
         QLabel {
             background-color: rgba(0, 0, 0, 0.8);
             color: #ffffff;
-            padding: 4px 8px;
-            border-radius: 4px;
-            font-size: 12px;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 500;
         }
     )");
     volumeFeedbackLabel->hide();
@@ -579,30 +581,42 @@ int main(int argc, char *argv[]) {
         }
     });
     
-    // 实现常用控制按钮的半透明显示，鼠标悬停时完全可见
+    // 实现常用控制按钮的统一样式
     QString buttonBaseStyle = R"(
         QPushButton {
-            background-color: rgba(0, 0, 0, 0.6);
+            background-color: rgba(26, 26, 26, 0.95);
             color: #ffffff;
-            border: none;
-            border-radius: 4px;
-            padding: 6px 12px;
-            font-size: 12px;
+            border: 2px solid #5aa0f2;
+            border-radius: 8px;
+            padding: 10px 20px;
+            font-size: 18px;
+            font-weight: 500;
             transition: all 0.2s ease;
-            opacity: 0.7;
+            opacity: 1;
+            min-height: 44px;
+            vertical-align: middle;
         }
         QPushButton:hover {
-            background-color: rgba(80, 80, 80, 0.9);
+            background-color: rgba(74, 144, 226, 0.9);
+            border-color: #6ab0f2;
             opacity: 1;
         }
         QPushButton:pressed {
-            background-color: rgba(120, 120, 120, 0.9);
+            background-color: rgba(64, 134, 216, 1.0);
+        }
+        /* 提高图标对比度 */
+        QPushButton[icon="true"] {
+            color: #ffffff;
+        }
+        /* 使用滤镜增强图标对比度 */
+        QPushButton {
+            filter: brightness(1.2);
         }
     )";
     
-    // 应用半透明样式到所有控制按钮
+    // 应用统一样式到所有控制按钮
     previousButton->setStyleSheet(buttonBaseStyle);
-    playButton->setStyleSheet(buttonBaseStyle + " QPushButton { min-width: 32px; min-height: 32px; }");
+    playButton->setStyleSheet(buttonBaseStyle + " QPushButton { min-width: 48px; min-height: 48px; font-size: 18px; }");
     nextButton->setStyleSheet(buttonBaseStyle);
     playModeButton->setStyleSheet(buttonBaseStyle);
     speedButton->setStyleSheet(buttonBaseStyle);
@@ -610,31 +624,45 @@ int main(int argc, char *argv[]) {
     favoritesListViewButton->setStyleSheet(buttonBaseStyle);
     muteButton->setStyleSheet(buttonBaseStyle);
     fullScreenButton->setStyleSheet(buttonBaseStyle);
-    resetSpeedButton->setStyleSheet(buttonBaseStyle);
+    resetSpeedButton->setStyleSheet(buttonBaseStyle + " QPushButton { padding: 0; min-width: 40px; min-height: 40px; }");
     
     // 更新收藏按钮的样式
     updateFavoriteButton();
     
-    videoButtonLayout->addLayout(playbackLayout);
+    // 将加载指示器添加到视频控制布局中
+    videoButtonLayout->addLayout(playbackLayout, 0);
     
     // 将速度按钮和重置速度按钮放在一个水平布局中
     QHBoxLayout *speedLayout = new QHBoxLayout();
-    speedLayout->addWidget(speedButton);
-    speedLayout->addWidget(resetSpeedButton);
-    speedLayout->setSpacing(4);
+    speedLayout->addWidget(speedButton, 0, Qt::AlignVCenter);
+    speedLayout->addWidget(resetSpeedButton, 0, Qt::AlignVCenter);
+    speedLayout->setSpacing(8);
+    speedLayout->setAlignment(Qt::AlignVCenter);
     
-    videoButtonLayout->addWidget(playModeButton);
+    // 确保重置按钮与速度按钮高度一致
+    resetSpeedButton->setFixedSize(36, 36);
+    // 设置重置按钮的样式，确保图标居中
+    resetSpeedButton->setStyleSheet(buttonBaseStyle + " QPushButton { padding: 0; }");
+    
+    // 设置音量滑块的宽度
+    volumeSlider->setFixedWidth(120);
+    
+    // 设置视频控制布局的间距和对齐方式
+    videoButtonLayout->setSpacing(15);
+    videoButtonLayout->setAlignment(Qt::AlignVCenter);
+    
+    videoButtonLayout->addWidget(playModeButton, 0, Qt::AlignVCenter);
     videoButtonLayout->addLayout(speedLayout);
-    videoButtonLayout->addWidget(favoriteButton);
-    videoButtonLayout->addWidget(infoButton);
-    videoButtonLayout->addWidget(favoritesListViewButton);
+    videoButtonLayout->addWidget(favoriteButton, 0, Qt::AlignVCenter);
+    videoButtonLayout->addWidget(infoButton, 0, Qt::AlignVCenter);
+    videoButtonLayout->addWidget(favoritesListViewButton, 0, Qt::AlignVCenter);
     
     videoButtonLayout->addStretch();
     
-    videoButtonLayout->addWidget(volumeLabel);
-    videoButtonLayout->addWidget(volumeSlider);
-    videoButtonLayout->addWidget(muteButton);
-    videoButtonLayout->addWidget(fullScreenButton);
+    videoButtonLayout->addWidget(volumeLabel, 0, Qt::AlignVCenter);
+    videoButtonLayout->addWidget(volumeSlider, 0, Qt::AlignVCenter);
+    videoButtonLayout->addWidget(muteButton, 0, Qt::AlignVCenter);
+    videoButtonLayout->addWidget(fullScreenButton, 0, Qt::AlignVCenter);
     
     videoControlLayout->addLayout(progressLayout);
     videoControlLayout->addLayout(videoButtonLayout);
@@ -648,6 +676,8 @@ int main(int argc, char *argv[]) {
     QGroupBox *cameraGroup = new QGroupBox("Camera Control");
     QHBoxLayout *cameraGroupLayout = new QHBoxLayout();
     cameraGroup->setLayout(cameraGroupLayout);
+    cameraGroupLayout->setSpacing(12);
+    cameraGroupLayout->setAlignment(Qt::AlignCenter);
     
     QPushButton *capturePhotoButton = new QPushButton("Capture Photo");
     QPushButton *startRecordingButton = new QPushButton("Start Recording");
@@ -656,6 +686,12 @@ int main(int argc, char *argv[]) {
     
     // 初始状态：停止按钮禁用
     stopRecordingButton->setEnabled(false);
+    
+    // 应用统一样式到相机控制按钮
+    capturePhotoButton->setStyleSheet(buttonBaseStyle);
+    startRecordingButton->setStyleSheet(buttonBaseStyle);
+    stopRecordingButton->setStyleSheet(buttonBaseStyle);
+    toggleCameraButton->setStyleSheet(buttonBaseStyle);
     
     QObject::connect(capturePhotoButton, &QPushButton::clicked, cameraWidget, &CameraWidget::capturePhoto);
     
@@ -700,21 +736,27 @@ int main(int argc, char *argv[]) {
     
     QObject::connect(toggleCameraButton, &QPushButton::clicked, cameraWidget, &CameraWidget::toggleCamera);
     
-    cameraGroupLayout->addWidget(capturePhotoButton);
-    cameraGroupLayout->addWidget(startRecordingButton);
-    cameraGroupLayout->addWidget(stopRecordingButton);
-    cameraGroupLayout->addWidget(toggleCameraButton);
+    cameraGroupLayout->addWidget(capturePhotoButton, 0, Qt::AlignVCenter);
+    cameraGroupLayout->addWidget(startRecordingButton, 0, Qt::AlignVCenter);
+    cameraGroupLayout->addWidget(stopRecordingButton, 0, Qt::AlignVCenter);
+    cameraGroupLayout->addWidget(toggleCameraButton, 0, Qt::AlignVCenter);
     
     // 屏幕录制部分
     QGroupBox *screenGroup = new QGroupBox("Screen Recording");
     QHBoxLayout *screenGroupLayout = new QHBoxLayout();
     screenGroup->setLayout(screenGroupLayout);
+    screenGroupLayout->setSpacing(12);
+    screenGroupLayout->setAlignment(Qt::AlignCenter);
     
     QPushButton *startScreenButton = new QPushButton("Start Screen Capture");
     QPushButton *stopScreenButton = new QPushButton("Stop Screen Capture");
     
     // 初始状态：停止按钮禁用
     stopScreenButton->setEnabled(false);
+    
+    // 应用统一样式到屏幕录制按钮
+    startScreenButton->setStyleSheet(buttonBaseStyle);
+    stopScreenButton->setStyleSheet(buttonBaseStyle);
     
     // 开始屏幕录制按钮连接
     QObject::connect(startScreenButton, &QPushButton::clicked, [screenCapturer, startScreenButton, stopScreenButton]() {
@@ -748,8 +790,12 @@ int main(int argc, char *argv[]) {
         qDebug() << "Screen capture output:" << output;
     });
     
-    screenGroupLayout->addWidget(startScreenButton);
-    screenGroupLayout->addWidget(stopScreenButton);
+    screenGroupLayout->addWidget(startScreenButton, 0, Qt::AlignVCenter);
+    screenGroupLayout->addWidget(stopScreenButton, 0, Qt::AlignVCenter);
+    
+    // 设置相机控制布局
+    cameraControlLayout->setSpacing(20);
+    cameraControlLayout->setAlignment(Qt::AlignCenter);
     
     // 添加到相机控制布局
     cameraControlLayout->addWidget(cameraGroup);
@@ -767,44 +813,56 @@ int main(int argc, char *argv[]) {
         QWidget {
             color: #ffffff; /* 白色文本，提高对比度 */
             background-color: #1a1a1a; /* 深灰色背景 */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 18px; /* 增大整体字体大小 */
         }
         QPushButton {
             color: #ffffff; /* 白色文本 */
-            background-color: rgba(74, 144, 226, 0.8); /* 高对比度的蓝色背景 */
-            border: 1px solid #5aa0f2; /* 蓝色边框，提高可见性 */
-            border-radius: 4px;
-            padding: 8px 16px;
-            font-size: 14px; /* 增大字体，提高可读性 */
+            background-color: rgba(74, 144, 226, 0.9); /* 高对比度的蓝色背景 */
+            border: 2px solid #5aa0f2; /* 蓝色边框，提高可见性 */
+            border-radius: 8px;
+            padding: 12px 24px;
+            font-size: 18px; /* 增大字体，提高可读性 */
             transition: all 0.2s ease;
-            opacity: 0.8;
-            min-height: 32px; /* 统一按钮高度，确保对齐 */
+            opacity: 1;
+            min-height: 44px; /* 统一按钮高度，确保对齐 */
             vertical-align: middle;
+            font-weight: 500;
         }
         QPushButton:hover {
-            background-color: rgba(84, 154, 236, 0.9); /* 悬停时更亮的蓝色 */
+            background-color: rgba(84, 154, 236, 0.95); /* 悬停时更亮的蓝色 */
+            border-color: #6ab0f2;
             opacity: 1;
         }
+        QPushButton:pressed {
+            background-color: rgba(74, 144, 226, 1.0);
+        }
         QSlider::groove:horizontal {
-            height: 8px; /* 更宽的滑块槽，提高可点击性 */
+            height: 12px; /* 更宽的滑块槽，提高可点击性 */
             background: rgba(255, 255, 255, 0.3); /* 更明显的背景 */
-            border-radius: 4px;
+            border-radius: 6px;
         }
         QSlider::handle:horizontal {
-            width: 16px; /* 更大的滑块手柄，提高可拖拽性 */
-            height: 16px;
+            width: 22px; /* 更大的滑块手柄，提高可拖拽性 */
+            height: 22px;
             background: #4a90e2; /* 高对比度的蓝色 */
-            border-radius: 8px;
-            margin: -4px 0;
+            border-radius: 50%;
+            margin: -5px 0;
             transition: all 0.2s ease;
         }
         QSlider::handle:horizontal:hover {
             background: #5aa0f2; /* 悬停时更亮的蓝色 */
-            transform: scale(1.1); /* 悬停时放大，提高可见性 */
+            transform: scale(1.3); /* 悬停时放大，提高可见性 */
         }
         QLabel {
             color: #ffffff; /* 白色文本，提高对比度 */
-            font-size: 14px; /* 增大字体，提高可读性 */
-            font-weight: 500; /* 略微加粗，提高可读性 */
+            font-size: 18px; /* 增大字体，提高可读性 */
+            font-weight: 600; /* 略微加粗，提高可读性 */
+            min-height: 28px;
+        }
+        /* 提高图标对比度 */
+        QAbstractButton {
+            color: #ffffff;
         }
     )";
     
