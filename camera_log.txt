@@ -1,0 +1,561 @@
+2025-12-02 15:15:48: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151548.mp4
+2025-12-02 15:15:48: Calling m_mediaRecorder->record()
+2025-12-02 15:15:48: Recording started, saving to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151548.mp4
+2025-12-02 15:15:54: Not recording
+2025-12-02 15:16:10: Not recording
+2025-12-02 15:16:12: Not recording
+2025-12-02 15:16:18: Not recording
+2025-12-02 15:16:18: Not recording
+2025-12-02 15:16:18: Not recording
+2025-12-02 15:16:19: Not recording
+2025-12-02 15:16:19: Not recording
+2025-12-02 15:16:19: Not recording
+2025-12-02 15:16:19: Not recording
+2025-12-02 15:16:20: Not recording
+2025-12-02 15:18:51: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151851.mp4
+2025-12-02 15:18:51: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:18:51: MediaRecorder is not available: 
+2025-12-02 15:18:53: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151853.mp4
+2025-12-02 15:18:53: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:18:53: MediaRecorder is not available: 
+2025-12-02 15:18:57: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151857.mp4
+2025-12-02 15:18:57: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:18:57: MediaRecorder is not available: 
+2025-12-02 15:18:57: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151857.mp4
+2025-12-02 15:18:57: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:18:57: MediaRecorder is not available: 
+2025-12-02 15:18:57: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151857.mp4
+2025-12-02 15:18:57: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:18:57: MediaRecorder is not available: 
+2025-12-02 15:18:57: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151857.mp4
+2025-12-02 15:18:57: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:18:57: MediaRecorder is not available: 
+2025-12-02 15:18:57: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151857.mp4
+2025-12-02 15:18:57: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:18:57: MediaRecorder is not available: 
+2025-12-02 15:18:57: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151857.mp4
+2025-12-02 15:18:57: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:18:57: MediaRecorder is not available: 
+2025-12-02 15:18:58: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151858.mp4
+2025-12-02 15:18:58: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:18:58: MediaRecorder is not available: 
+2025-12-02 15:18:58: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151858.mp4
+2025-12-02 15:18:58: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:18:58: MediaRecorder is not available: 
+2025-12-02 15:18:58: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151858.mp4
+2025-12-02 15:18:58: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:18:58: MediaRecorder is not available: 
+2025-12-02 15:19:06: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151906.mp4
+2025-12-02 15:19:06: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:19:06: MediaRecorder is not available: 
+2025-12-02 15:19:07: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151907.mp4
+2025-12-02 15:19:07: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:19:07: MediaRecorder is not available: 
+2025-12-02 15:19:07: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_151907.mp4
+2025-12-02 15:19:07: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:19:07: MediaRecorder is not available: 
+2025-12-02 15:27:35: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152735.mp4
+2025-12-02 15:27:35: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:27:35: MediaRecorder is not available: 
+2025-12-02 15:27:38: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152738.mp4
+2025-12-02 15:27:38: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:27:38: MediaRecorder is not available: 
+2025-12-02 15:27:58: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152758.mp4
+2025-12-02 15:27:58: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:27:58: MediaRecorder is not available: 
+2025-12-02 15:27:58: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152758.mp4
+2025-12-02 15:27:58: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:27:58: MediaRecorder is not available: 
+2025-12-02 15:27:58: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152758.mp4
+2025-12-02 15:27:58: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:27:58: MediaRecorder is not available: 
+2025-12-02 15:27:58: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152758.mp4
+2025-12-02 15:27:58: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:27:58: MediaRecorder is not available: 
+2025-12-02 15:27:59: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152759.mp4
+2025-12-02 15:27:59: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:27:59: MediaRecorder is not available: 
+2025-12-02 15:27:59: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152759.mp4
+2025-12-02 15:27:59: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:27:59: MediaRecorder is not available: 
+2025-12-02 15:27:59: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152759.mp4
+2025-12-02 15:27:59: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:27:59: MediaRecorder is not available: 
+2025-12-02 15:27:59: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152759.mp4
+2025-12-02 15:27:59: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:27:59: MediaRecorder is not available: 
+2025-12-02 15:27:59: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152759.mp4
+2025-12-02 15:27:59: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:27:59: MediaRecorder is not available: 
+2025-12-02 15:27:59: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152759.mp4
+2025-12-02 15:27:59: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:27:59: MediaRecorder is not available: 
+2025-12-02 15:27:59: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152759.mp4
+2025-12-02 15:27:59: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:27:59: MediaRecorder is not available: 
+2025-12-02 15:28:00: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152800.mp4
+2025-12-02 15:28:00: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:00: MediaRecorder is not available: 
+2025-12-02 15:28:00: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152800.mp4
+2025-12-02 15:28:00: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:00: MediaRecorder is not available: 
+2025-12-02 15:28:01: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152801.mp4
+2025-12-02 15:28:01: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:01: MediaRecorder is not available: 
+2025-12-02 15:28:01: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152801.mp4
+2025-12-02 15:28:01: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:01: MediaRecorder is not available: 
+2025-12-02 15:28:02: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152802.mp4
+2025-12-02 15:28:02: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:02: MediaRecorder is not available: 
+2025-12-02 15:28:02: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152802.mp4
+2025-12-02 15:28:02: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:02: MediaRecorder is not available: 
+2025-12-02 15:28:02: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152802.mp4
+2025-12-02 15:28:02: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:02: MediaRecorder is not available: 
+2025-12-02 15:28:02: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152802.mp4
+2025-12-02 15:28:02: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:02: MediaRecorder is not available: 
+2025-12-02 15:28:02: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152802.mp4
+2025-12-02 15:28:02: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:02: MediaRecorder is not available: 
+2025-12-02 15:28:02: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152802.mp4
+2025-12-02 15:28:02: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:02: MediaRecorder is not available: 
+2025-12-02 15:28:03: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152803.mp4
+2025-12-02 15:28:03: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:03: MediaRecorder is not available: 
+2025-12-02 15:28:03: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152803.mp4
+2025-12-02 15:28:03: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:03: MediaRecorder is not available: 
+2025-12-02 15:28:03: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152803.mp4
+2025-12-02 15:28:03: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:03: MediaRecorder is not available: 
+2025-12-02 15:28:03: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152803.mp4
+2025-12-02 15:28:03: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:03: MediaRecorder is not available: 
+2025-12-02 15:28:03: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152803.mp4
+2025-12-02 15:28:03: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:03: MediaRecorder is not available: 
+2025-12-02 15:28:03: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152803.mp4
+2025-12-02 15:28:03: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:03: MediaRecorder is not available: 
+2025-12-02 15:28:03: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152803.mp4
+2025-12-02 15:28:03: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:03: MediaRecorder is not available: 
+2025-12-02 15:28:04: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152804.mp4
+2025-12-02 15:28:04: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:04: MediaRecorder is not available: 
+2025-12-02 15:28:04: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152804.mp4
+2025-12-02 15:28:04: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:04: MediaRecorder is not available: 
+2025-12-02 15:28:04: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152804.mp4
+2025-12-02 15:28:04: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:04: MediaRecorder is not available: 
+2025-12-02 15:28:04: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152804.mp4
+2025-12-02 15:28:04: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:04: MediaRecorder is not available: 
+2025-12-02 15:28:04: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152804.mp4
+2025-12-02 15:28:04: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:04: MediaRecorder is not available: 
+2025-12-02 15:28:04: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152804.mp4
+2025-12-02 15:28:04: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:04: MediaRecorder is not available: 
+2025-12-02 15:28:05: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152805.mp4
+2025-12-02 15:28:05: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:05: MediaRecorder is not available: 
+2025-12-02 15:28:05: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152805.mp4
+2025-12-02 15:28:05: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:05: MediaRecorder is not available: 
+2025-12-02 15:28:05: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152805.mp4
+2025-12-02 15:28:05: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:05: MediaRecorder is not available: 
+2025-12-02 15:28:05: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152805.mp4
+2025-12-02 15:28:05: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:05: MediaRecorder is not available: 
+2025-12-02 15:28:05: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152805.mp4
+2025-12-02 15:28:05: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:05: MediaRecorder is not available: 
+2025-12-02 15:28:05: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152805.mp4
+2025-12-02 15:28:05: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:05: MediaRecorder is not available: 
+2025-12-02 15:28:06: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152806.mp4
+2025-12-02 15:28:06: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:06: MediaRecorder is not available: 
+2025-12-02 15:28:06: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152806.mp4
+2025-12-02 15:28:06: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:06: MediaRecorder is not available: 
+2025-12-02 15:28:06: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152806.mp4
+2025-12-02 15:28:06: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:06: MediaRecorder is not available: 
+2025-12-02 15:28:06: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152806.mp4
+2025-12-02 15:28:06: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:06: MediaRecorder is not available: 
+2025-12-02 15:28:06: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152806.mp4
+2025-12-02 15:28:06: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:06: MediaRecorder is not available: 
+2025-12-02 15:28:06: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152806.mp4
+2025-12-02 15:28:06: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:06: MediaRecorder is not available: 
+2025-12-02 15:28:07: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_152807.mp4
+2025-12-02 15:28:07: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:28:07: MediaRecorder is not available: 
+2025-12-02 15:34:47: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153447.mp4
+2025-12-02 15:34:47: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:34:47: Setting camera to CaptureVideo mode
+2025-12-02 15:34:47: Camera mode switched, retrying recording
+2025-12-02 15:34:47: MediaRecorder is not available: 
+2025-12-02 15:34:50: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153450.mp4
+2025-12-02 15:34:50: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:34:50: Setting camera to CaptureVideo mode
+2025-12-02 15:34:51: Camera mode switched, retrying recording
+2025-12-02 15:34:51: MediaRecorder is not available: 
+2025-12-02 15:35:25: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153525.mp4
+2025-12-02 15:35:25: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:35:25: Setting camera to CaptureVideo mode
+2025-12-02 15:35:26: Camera mode switched, retrying recording
+2025-12-02 15:35:26: MediaRecorder is not available: 
+2025-12-02 15:35:30: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153530.mp4
+2025-12-02 15:35:30: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:35:30: Setting camera to CaptureVideo mode
+2025-12-02 15:35:31: Camera mode switched, retrying recording
+2025-12-02 15:35:31: MediaRecorder is not available: 
+2025-12-02 15:39:30: Supported container formats: 
+2025-12-02 15:39:30: Supported video codecs: 
+2025-12-02 15:39:30: Supported audio codecs: 
+2025-12-02 15:39:36: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153936.mp4
+2025-12-02 15:39:36: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:36: Setting camera to CaptureVideo mode
+2025-12-02 15:39:37: Camera mode switched, retrying recording
+2025-12-02 15:39:37: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153936.mp4
+2025-12-02 15:39:37: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153936.mp4
+2025-12-02 15:39:37: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:37: Calling m_mediaRecorder->record()
+2025-12-02 15:39:37: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:37: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153936.mp4
+2025-12-02 15:39:41: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153941.mp4
+2025-12-02 15:39:41: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:41: Setting camera to CaptureVideo mode
+2025-12-02 15:39:42: Camera mode switched, retrying recording
+2025-12-02 15:39:42: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153941.mp4
+2025-12-02 15:39:42: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153941.mp4
+2025-12-02 15:39:42: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:42: Calling m_mediaRecorder->record()
+2025-12-02 15:39:42: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:42: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153941.mp4
+2025-12-02 15:39:46: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153946.mp4
+2025-12-02 15:39:46: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:46: Setting camera to CaptureVideo mode
+2025-12-02 15:39:46: Camera mode switched, retrying recording
+2025-12-02 15:39:46: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153946.mp4
+2025-12-02 15:39:46: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153946.mp4
+2025-12-02 15:39:46: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:46: Calling m_mediaRecorder->record()
+2025-12-02 15:39:46: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:46: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153946.mp4
+2025-12-02 15:39:47: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153947.mp4
+2025-12-02 15:39:47: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:47: Setting camera to CaptureVideo mode
+2025-12-02 15:39:47: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153947.mp4
+2025-12-02 15:39:47: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:47: Setting camera to CaptureVideo mode
+2025-12-02 15:39:48: Camera mode switched, retrying recording
+2025-12-02 15:39:48: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153947.mp4
+2025-12-02 15:39:48: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153947.mp4
+2025-12-02 15:39:48: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:48: Calling m_mediaRecorder->record()
+2025-12-02 15:39:48: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:48: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153947.mp4
+2025-12-02 15:39:48: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153948.mp4
+2025-12-02 15:39:48: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:48: Setting camera to CaptureVideo mode
+2025-12-02 15:39:48: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153948.mp4
+2025-12-02 15:39:48: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:48: Setting camera to CaptureVideo mode
+2025-12-02 15:39:48: Camera mode switched, retrying recording
+2025-12-02 15:39:48: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153947.mp4
+2025-12-02 15:39:48: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153947.mp4
+2025-12-02 15:39:48: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:48: Calling m_mediaRecorder->record()
+2025-12-02 15:39:48: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:48: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153947.mp4
+2025-12-02 15:39:49: Camera mode switched, retrying recording
+2025-12-02 15:39:49: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153948.mp4
+2025-12-02 15:39:49: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153948.mp4
+2025-12-02 15:39:49: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:49: Calling m_mediaRecorder->record()
+2025-12-02 15:39:49: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:49: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153948.mp4
+2025-12-02 15:39:49: Camera mode switched, retrying recording
+2025-12-02 15:39:49: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153948.mp4
+2025-12-02 15:39:49: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153948.mp4
+2025-12-02 15:39:49: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:49: Calling m_mediaRecorder->record()
+2025-12-02 15:39:49: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:39:49: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_153948.mp4
+2025-12-02 15:44:09: Supported container formats: 
+2025-12-02 15:44:09: Supported video codecs: 
+2025-12-02 15:44:09: Supported audio codecs: 
+2025-12-02 15:44:13: Camera status changed to: 2 (2)
+2025-12-02 15:44:13: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:44:13: Camera status changed to: StartingStatus (6)
+2025-12-02 15:44:14: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:44:14: Camera state changed to: ActiveState (2)
+2025-12-02 15:44:15: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154415.mp4
+2025-12-02 15:44:15: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:44:15: Setting camera to CaptureVideo mode
+2025-12-02 15:44:15: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:44:16: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:44:16: Camera status changed to: StartingStatus (6)
+2025-12-02 15:44:16: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:44:16: Camera mode switched, retrying recording
+2025-12-02 15:44:16: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154415.mp4
+2025-12-02 15:44:16: Supported containers: 
+2025-12-02 15:44:16: No supported containers found
+2025-12-02 15:44:16: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154415.mp4
+2025-12-02 15:44:16: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:44:16: Calling m_mediaRecorder->record()
+2025-12-02 15:44:16: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:44:16: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154415.mp4
+2025-12-02 15:44:20: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154420.mp4
+2025-12-02 15:44:20: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:44:20: Setting camera to CaptureVideo mode
+2025-12-02 15:44:20: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:44:20: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:44:20: Camera status changed to: StartingStatus (6)
+2025-12-02 15:44:20: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:44:20: Camera mode switched, retrying recording
+2025-12-02 15:44:20: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154420.mp4
+2025-12-02 15:44:20: Supported containers: 
+2025-12-02 15:44:20: No supported containers found
+2025-12-02 15:44:20: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154420.mp4
+2025-12-02 15:44:20: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:44:20: Calling m_mediaRecorder->record()
+2025-12-02 15:44:20: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:44:20: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154420.mp4
+2025-12-02 15:44:22: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154422.mp4
+2025-12-02 15:44:22: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:44:22: Setting camera to CaptureVideo mode
+2025-12-02 15:44:22: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:44:22: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:44:22: Camera status changed to: StartingStatus (6)
+2025-12-02 15:44:22: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:44:23: Camera mode switched, retrying recording
+2025-12-02 15:44:23: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154422.mp4
+2025-12-02 15:44:23: Supported containers: 
+2025-12-02 15:44:23: No supported containers found
+2025-12-02 15:44:23: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154422.mp4
+2025-12-02 15:44:23: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:44:23: Calling m_mediaRecorder->record()
+2025-12-02 15:44:23: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:44:23: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154422.mp4
+2025-12-02 15:47:59: Supported container formats: 
+2025-12-02 15:47:59: Supported video codecs: 
+2025-12-02 15:47:59: Supported audio codecs: 
+2025-12-02 15:48:02: Camera status changed to: 2 (2)
+2025-12-02 15:48:02: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:48:02: Camera status changed to: StartingStatus (6)
+2025-12-02 15:48:03: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:48:03: Camera state changed to: ActiveState (2)
+2025-12-02 15:48:04: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154804.mp4
+2025-12-02 15:48:04: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:48:04: Setting camera to CaptureVideo mode
+2025-12-02 15:48:04: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:48:04: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:48:04: Camera status changed to: StartingStatus (6)
+2025-12-02 15:48:04: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:48:04: Camera mode switched, retrying recording
+2025-12-02 15:48:04: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154804.mp4
+2025-12-02 15:48:04: Supported containers: 
+2025-12-02 15:48:04: No supported containers found
+2025-12-02 15:48:04: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154804.mp4
+2025-12-02 15:48:04: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:48:04: Calling m_mediaRecorder->record()
+2025-12-02 15:48:04: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:48:04: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154804.mp4
+2025-12-02 15:48:08: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154808.mp4
+2025-12-02 15:48:08: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:48:08: Setting camera to CaptureVideo mode
+2025-12-02 15:48:08: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:48:08: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:48:08: Camera status changed to: StartingStatus (6)
+2025-12-02 15:48:08: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:48:09: Camera mode switched, retrying recording
+2025-12-02 15:48:09: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154804.mp4
+2025-12-02 15:48:09: Supported containers: 
+2025-12-02 15:48:09: No supported containers found
+2025-12-02 15:48:09: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154804.mp4
+2025-12-02 15:48:09: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:48:09: Calling m_mediaRecorder->record()
+2025-12-02 15:48:09: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:48:09: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154804.mp4
+2025-12-02 15:48:09: Camera mode switched, retrying recording
+2025-12-02 15:48:09: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154808.mp4
+2025-12-02 15:48:09: Supported containers: 
+2025-12-02 15:48:09: No supported containers found
+2025-12-02 15:48:09: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154808.mp4
+2025-12-02 15:48:09: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:48:09: Calling m_mediaRecorder->record()
+2025-12-02 15:48:09: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:48:09: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154808.mp4
+2025-12-02 15:48:11: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154811.mp4
+2025-12-02 15:48:11: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:48:11: Setting camera to CaptureVideo mode
+2025-12-02 15:48:11: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:48:11: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:48:11: Camera status changed to: StartingStatus (6)
+2025-12-02 15:48:11: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:48:12: Camera mode switched, retrying recording
+2025-12-02 15:48:12: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154804.mp4
+2025-12-02 15:48:12: Supported containers: 
+2025-12-02 15:48:12: No supported containers found
+2025-12-02 15:48:12: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154804.mp4
+2025-12-02 15:48:12: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:48:12: Calling m_mediaRecorder->record()
+2025-12-02 15:48:12: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:48:12: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154804.mp4
+2025-12-02 15:48:12: Camera mode switched, retrying recording
+2025-12-02 15:48:12: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154808.mp4
+2025-12-02 15:48:12: Supported containers: 
+2025-12-02 15:48:12: No supported containers found
+2025-12-02 15:48:12: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154808.mp4
+2025-12-02 15:48:12: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:48:12: Calling m_mediaRecorder->record()
+2025-12-02 15:48:12: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:48:12: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154808.mp4
+2025-12-02 15:48:12: Camera mode switched, retrying recording
+2025-12-02 15:48:12: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154811.mp4
+2025-12-02 15:48:12: Supported containers: 
+2025-12-02 15:48:12: No supported containers found
+2025-12-02 15:48:12: Output location set to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154811.mp4
+2025-12-02 15:48:12: Before record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:48:12: Calling m_mediaRecorder->record()
+2025-12-02 15:48:12: After record() - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:48:12: Recording requested, will save to e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_154811.mp4
+2025-12-02 15:48:19: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:48:19: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:48:19: Camera state changed to: LoadedState (1)
+2025-12-02 15:54:35: Supported container formats: 
+2025-12-02 15:54:35: Supported video codecs: 
+2025-12-02 15:54:35: Supported audio codecs: 
+2025-12-02 15:54:36: Camera status changed to: 2 (2)
+2025-12-02 15:54:36: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:54:36: Camera status changed to: StartingStatus (6)
+2025-12-02 15:54:37: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:54:37: Camera state changed to: ActiveState (2)
+2025-12-02 15:54:38: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_155438.mp4
+2025-12-02 15:54:38: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:54:38: Setting camera to CaptureVideo mode
+2025-12-02 15:54:38: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:54:38: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:54:38: Camera status changed to: StartingStatus (6)
+2025-12-02 15:54:39: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:54:39: Camera mode switched, retrying recording
+2025-12-02 15:54:39: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_155438.mp4
+2025-12-02 15:54:39: Supported containers: 
+2025-12-02 15:54:39: No supported containers found
+2025-12-02 15:54:40: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_155440.mp4
+2025-12-02 15:54:40: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:54:40: Setting camera to CaptureVideo mode
+2025-12-02 15:54:40: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:54:41: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:54:41: Camera status changed to: StartingStatus (6)
+2025-12-02 15:54:41: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:54:41: Camera mode switched, retrying recording
+2025-12-02 15:54:41: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_155440.mp4
+2025-12-02 15:54:41: Supported containers: 
+2025-12-02 15:54:41: No supported containers found
+2025-12-02 15:54:44: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_155444.mp4
+2025-12-02 15:54:44: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:54:44: Setting camera to CaptureVideo mode
+2025-12-02 15:54:44: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:54:45: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:54:45: Camera status changed to: StartingStatus (6)
+2025-12-02 15:54:45: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:54:45: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_155445.mp4
+2025-12-02 15:54:45: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:54:45: Setting camera to CaptureVideo mode
+2025-12-02 15:54:45: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:54:45: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:54:45: Camera status changed to: StartingStatus (6)
+2025-12-02 15:54:45: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:54:45: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_155445.mp4
+2025-12-02 15:54:45: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:54:45: Setting camera to CaptureVideo mode
+2025-12-02 15:54:45: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:54:46: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:54:46: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_155446.mp4
+2025-12-02 15:54:46: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:54:46: Setting camera to CaptureVideo mode
+2025-12-02 15:54:46: Camera status changed to: StartingStatus (6)
+2025-12-02 15:54:46: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:54:46: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_155446.mp4
+2025-12-02 15:54:46: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:54:46: Setting camera to CaptureVideo mode
+2025-12-02 15:54:46: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:54:46: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:54:46: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_155446.mp4
+2025-12-02 15:54:46: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:54:46: Setting camera to CaptureVideo mode
+2025-12-02 15:54:46: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_155446.mp4
+2025-12-02 15:54:46: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:54:46: Setting camera to CaptureVideo mode
+2025-12-02 15:54:46: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_155446.mp4
+2025-12-02 15:54:46: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:54:46: Setting camera to CaptureVideo mode
+2025-12-02 15:54:46: Camera status changed to: StartingStatus (6)
+2025-12-02 15:54:46: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:54:47: Camera mode switched, retrying recording
+2025-12-02 15:54:47: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_155446.mp4
+2025-12-02 15:54:47: Supported containers: 
+2025-12-02 15:54:47: No supported containers found
+2025-12-02 15:55:18: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:55:18: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:55:18: Camera state changed to: LoadedState (1)
+2025-12-02 15:58:26: Supported container formats: 
+2025-12-02 15:58:26: Supported video codecs: 
+2025-12-02 15:58:26: Supported audio codecs: 
+2025-12-02 15:58:29: Camera status changed to: 2 (2)
+2025-12-02 15:58:29: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:58:29: Camera status changed to: StartingStatus (6)
+2025-12-02 15:58:30: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:58:30: Camera state changed to: ActiveState (2)
+2025-12-02 15:58:31: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_155831.mp4
+2025-12-02 15:58:31: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 15:58:31: Setting camera to CaptureVideo mode
+2025-12-02 15:58:31: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:58:32: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:58:32: Camera status changed to: StartingStatus (6)
+2025-12-02 15:58:32: Camera status changed to: ActiveStatus (8)
+2025-12-02 15:58:32: Camera mode switched, retrying recording
+2025-12-02 15:58:32: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_155831.mp4
+2025-12-02 15:58:32: Supported containers: 
+2025-12-02 15:58:32: No supported containers found
+2025-12-02 15:58:33: Recording stop requested, state updated
+2025-12-02 15:59:14: Camera status changed to: StoppingStatus (7)
+2025-12-02 15:59:14: Camera status changed to: LoadedStatus (4)
+2025-12-02 15:59:14: Camera state changed to: LoadedState (1)
+2025-12-02 16:00:18: Supported container formats: 
+2025-12-02 16:00:18: Supported video codecs: 
+2025-12-02 16:00:18: Supported audio codecs: 
+2025-12-02 16:00:25: Camera status changed to: 2 (2)
+2025-12-02 16:00:25: Camera status changed to: LoadedStatus (4)
+2025-12-02 16:00:25: Camera status changed to: StartingStatus (6)
+2025-12-02 16:00:26: Camera status changed to: ActiveStatus (8)
+2025-12-02 16:00:26: Camera state changed to: ActiveState (2)
+2025-12-02 16:00:27: Setting output location to: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_160027.mp4
+2025-12-02 16:00:27: After setOutputLocation - state: 0, status: 0, error: 0, errorString: 
+2025-12-02 16:00:27: Setting camera to CaptureVideo mode
+2025-12-02 16:00:27: Camera status changed to: StoppingStatus (7)
+2025-12-02 16:00:27: Camera status changed to: LoadedStatus (4)
+2025-12-02 16:00:27: Camera status changed to: StartingStatus (6)
+2025-12-02 16:00:28: Camera status changed to: ActiveStatus (8)
+2025-12-02 16:00:28: Camera mode switched, retrying recording
+2025-12-02 16:00:28: Starting recording internal - path: e:/CS 2023-02/User Inteface/2811_cw3-master-release-lowres/videos/20251202_160027.mp4
+2025-12-02 16:00:28: Supported containers: 
+2025-12-02 16:00:28: No supported containers found
+2025-12-02 16:00:31: Recording stop requested
+2025-12-02 16:07:09: Camera status changed to: StoppingStatus (7)
+2025-12-02 16:07:09: Camera status changed to: LoadedStatus (4)
+2025-12-02 16:07:09: Camera state changed to: LoadedState (1)
